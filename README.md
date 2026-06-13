@@ -5,7 +5,8 @@ The book explains the discipline; this repo hands you the artifacts: a
 tool-neutral agent constitution, a context map, ADRs, a runnable gate, and a
 small reference-app skeleton — copy them into your own project and adapt.
 
-> Pinned to the **First Edition**. Tag `v1.0` matches the printed book.
+> Versioned to track the book: the kit will be tagged `v1.0` when the First
+> Edition ships, so a printed reference always resolves to a matching snapshot.
 
 ## Use it with any coding agent
 
