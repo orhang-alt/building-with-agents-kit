@@ -1,0 +1,16 @@
+name: gates
+# The kit eats its own dog food: every push runs the same gate the book teaches.
+# Add format/lint/type/test steps here as the reference app grows.
+on:
+  push:
+  pull_request:
+jobs:
+  gates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Size ratchet
+        run: python gates/ratchet.py
