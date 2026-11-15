@@ -31,6 +31,7 @@ mirror that pattern in your project.
 
 ```
 AGENTS.md                 the agent constitution (canonical)
+REVIEW.md                 the AI reviewer policy and finding levels
 context-map.md            bounded contexts, invariants, relationships
 gates/ratchet.py          a runnable size ratchet  (python gates/ratchet.py)
 docs/
@@ -53,6 +54,7 @@ are themselves a teaching artifact — read them to see the discipline in action
 | Book artifact | Here |
 |---|---|
 | The agent constitution (Appendix D) | `AGENTS.md` |
+| Review policy (Appendix D)           | `REVIEW.md` |
 | Context map (Ch. DDD / Appendix D)  | `context-map.md` |
 | ADR template + examples             | `docs/adr/` |
 | Definition of Done / risk register / debt ledger | `docs/` |

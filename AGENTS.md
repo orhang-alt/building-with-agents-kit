@@ -14,6 +14,7 @@ non-negotiable quality: **it must practise what the book preaches.**
 - Context map:  `context-map.md`     (boundaries, invariants, relationships)
 - Decisions:    `docs/adr/`          (one ADR per significant choice)
 - Known debt:   `docs/debt-ledger.md`
+- Review policy: `REVIEW.md`        (passes, finding levels, exclusions)
 - Gates:        `gates/`             (and `.github/workflows/gates.yml`)
 
 ## How we work here
@@ -45,3 +46,5 @@ non-negotiable quality: **it must practise what the book preaches.**
 ## Reviewing your own work
 State what changed, why, which invariants you preserved, and which gate proves
 it. A diff a reviewer cannot explain in one breath is too big.
+When acting as a reviewer, load `REVIEW.md`; its findings inform the owner but
+do not approve a change.
