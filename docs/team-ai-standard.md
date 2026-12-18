@@ -10,6 +10,7 @@ Approved purpose:   <tasks and risk classes this profile may perform>
 Provider/deployment:<service tier, tenant or local deployment>
 Model/version rule: <evaluated IDs; pinned, range, or controlled update channel>
 Data allowed:       <classification(s)>     Prohibited: <classes/material>
+Rights baseline:    <jurisdiction/policy/review date; terms revision; match control; clearance owner>
 Tools and network:  <allowed tools, destinations, credential scope, ceilings>
 Write scope:        <paths/systems>          Protected: <paths/systems>
 Maximum autonomy:   <propose | write | open PR | bounded merge>

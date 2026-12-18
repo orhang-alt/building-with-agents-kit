@@ -1,8 +1,8 @@
 # Debt ledger
 
-Technical debt is dangerous only when it is invisible. Each shortcut is a named,
-dated line with a trigger for repayment.
+Recording a shortcut makes it visible. Its cost remains until someone acts.
+Review each entry when its repayment trigger is reached.
 
-| # | Shortcut taken    | Why (the force) | Cost if ignored | Trigger to repay         |
-|---|-------------------|-----------------|-----------------|--------------------------|
-| 1 | <the compromise>  | <why rational>  | <what it risks> | <event that forces it>   |
+| # | Date       | Shortcut | Reason | Cost if ignored | Repayment trigger |
+|---|------------|----------|--------|-----------------|-------------------|
+| 1 | YYYY-MM-DD | <choice> | <why>  | <consequence>   | <event or date>   |
