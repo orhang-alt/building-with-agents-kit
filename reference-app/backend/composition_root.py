@@ -6,10 +6,9 @@
 def main(argv):
     config   = load_config(argv)                 # adapter: environment
     db       = Database(config.db_path)          # adapter: storage
-    recipes  = RecipeStore(db)                   # context: Recipes
-    pantry   = PantryStore(db)                   # context: Pantry
-    planner  = MealPlanner(recipes, pantry)      # context: Meal Plan
-    shopping = ShoppingList(planner, pantry)     # context: Shopping
-    return dispatch(argv.action,                 # boundary: one action in,
-                    recipes, pantry,             #   one JSON document out
-                    planner, shopping)
+    recipes  = RecipeStore(db)                   # adapter owned by Recipes
+    pantry   = PantryStore(db)                   # adapter owned by Pantry
+    planner  = MealPlanner(recipes.summary)       # read-only recipe port
+    shopping = ShoppingList(planner.confirmed, pantry.stock)
+    return dispatch(argv.action,                 # expose only the actions
+                    planner.add, shopping.add)   # one JSON document out

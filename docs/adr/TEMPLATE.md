@@ -1,13 +1,15 @@
 # ADR-NNN: <short imperative title>
-
 Date: YYYY-MM-DD            Status: proposed | accepted | superseded
+Supersedes: <prior ADR or none>
 
 ## Context
-<the forces and constraints; link the incident or requirement that prompted this>
-
+<forces, constraints, incident or requirement>
 ## Decision
-<what we will do, in the active voice>
-
+<what we will do and why>
+## Non-decisions
+<what remains open or outside this decision>
 ## Consequences
-<what becomes easier, what becomes harder, what we now live with;
- note anything a future reader must not undo without a new ADR>
+<benefits, costs and constraints to preserve>
+## Reversal
+<how to unwind safely, or why reversal is unavailable>
+Revisit when: <observable trigger, evidence source and owner>
